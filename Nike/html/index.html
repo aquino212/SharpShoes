@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SharpShoes | Loja de Tênis Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">SharpShoes</a>
+      <nav class="main-nav">
+        <a href="#colecao">Coleção</a>
+        <a href="#destaques">Destaques</a>
+        <a href="#auth">Entrar</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn-primary" href="#colecao">Comprar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Premium Sneakers</span>
+          <h1>SharpShoes: o poder do estilo e performance.</h1>
+          <p>Descubra tênis com design arrojado, conforto total e performance de alto nível. Seja para treinos intensos ou lifestyle urbano, sua próxima conquista começa aqui.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#colecao">Ver coleção</a>
+            <a class="btn btn-secondary" href="#destaques">Destaques</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img class="hero-img" src="images/airmotion-pro-hero.jpg" alt="Tênis AirMotion Pro em destaque" />
+        </div>
+        <div class="shoe-card">
+          <img class="shoe-card-img" src="images/sharp-runner-x.jpg" alt="Sharp Runner X" />
+          <div class="shoe-badge">Edição Limitada</div>
+          <h2>Sharp Runner X</h2>
+          <p>Design leve com amortecimento avançado e grafismos premium.</p>
+          <span class="price">R$ 599,00</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="destaques" class="section section-highlight">
+      <div class="container">
+        <div class="section-header">
+          <small>Destaques</small>
+          <h2>Os tênis que marcam cada passo</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Performance Máxima</h3>
+            <p>Solado responsivo e leveza que garante energia em cada corrida.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Visual Impactante</h3>
+            <p>Estilo urbano com acabamentos sofisticados para qualquer look.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Conforto Duradouro</h3>
+            <p>Entressola acolchoada e suporte anatômico para uso diário.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="colecao" class="section section-products">
+      <div class="container">
+        <div class="section-header">
+          <small>Coleção SharpShoes</small>
+          <h2>Escolha seu próximo tênis de performance</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img class="product-image" src="images/sharp-runner-x.jpg" alt="Sharp Runner X" />
+            <div class="product-info">
+              <h3>Sharp Runner X</h3>
+              <p>Ideal para treino, corrida e lifestyle com amortecimento dinâmico.</p>
+              <span class="product-price">R$ 599,00</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <img class="product-image" src="images/urban-glide.jpg" alt="Urban Glide" />
+            <div class="product-info">
+              <h3>Urban Glide</h3>
+              <p>Estilo minimalista e construção leve para caminhar com atitude.</p>
+              <span class="product-price">R$ 529,00</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <img class="product-image" src="images/airmotion-pro.jpg" alt="AirMotion Pro" />
+            <div class="product-info">
+              <h3>AirMotion Pro</h3>
+              <p>Suspensão superior para corridas de alta performance e conforto máximo.</p>
+              <span class="product-price">R$ 649,00</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="auth" class="section section-auth">
+      <div class="container">
+        <div class="section-header">
+          <small>Conta</small>
+          <h2>Entre ou cadastre-se para aproveitar ofertas exclusivas</h2>
+        </div>
+        <div class="auth-grid">
+          <article class="auth-card auth-login">
+            <h3>Entrar</h3>
+            <p>Já tem conta? Acesse seu espaço e finalize suas compras com rapidez.</p>
+            <form action="shop.html" method="get">
+              <div class="form-group">
+                <label for="login-email">Email</label>
+                <input id="login-email" type="email" class="form-control" placeholder="seu@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="login-password">Senha</label>
+                <input id="login-password" type="password" class="form-control" placeholder="••••••••" required />
+              </div>
+              <button class="btn btn-primary" type="submit">Entrar</button>
+            </form>
+          </article>
+          <article class="auth-card auth-register">
+            <h3>Cadastrar</h3>
+            <p>Crie sua conta SharpShoes e receba novidades em primeira mão.</p>
+            <form action="shop.html" method="get">
+              <div class="form-group">
+                <label for="register-name">Nome completo</label>
+                <input id="register-name" type="text" class="form-control" placeholder="Seu nome" required />
+              </div>
+              <div class="form-group">
+                <label for="register-email">Email</label>
+                <input id="register-email" type="email" class="form-control" placeholder="seu@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="register-password">Senha</label>
+                <input id="register-password" type="password" class="form-control" placeholder="Crie uma senha" required />
+              </div>
+              <button class="btn btn-secondary" type="submit">Criar conta</button>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section section-about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <small>Sobre a SharpShoes</small>
+          <h2>Feita para atletas urbanos e apaixonados por tênis</h2>
+          <p>Na SharpShoes, reunimos o melhor da tecnologia esportiva com um design contemporâneo. Cada modelo é pensado para oferecer desempenho, estilo e durabilidade, sempre com acabamento premium.</p>
+          <ul>
+            <li>Entrega rápida e frete grátis em pedidos selecionados</li>
+            <li>Atendimento personalizado</li>
+            <li>Garantia de qualidade e troca fácil</li>
+          </ul>
+        </div>
+        <div class="about-visual">
+          <img src="images/airmotion-pro-hero.jpg" alt="Tênis SharpShoes em destaque" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#">SharpShoes</a>
+        <p>Loja de tênis premium com design e performance de alto nível.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#colecao">Coleção</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <p class="footer-note">© 2026 SharpShoes. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

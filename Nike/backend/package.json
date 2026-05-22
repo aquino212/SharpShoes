@@ -1,0 +1,14 @@
+{
+  "name": "nike-backend",
+  "version": "1.0.0",
+  "description": "Backend simples para o site Nike (API + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node db/init.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}

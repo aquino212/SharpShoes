@@ -1,0 +1,14 @@
+{
+  "name": "nike-shoes-store",
+  "version": "1.0.0",
+  "description": "Loja SharpShoes com Node.js e SQLite",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "node backend/db/init.js && node backend/server.js",
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}
